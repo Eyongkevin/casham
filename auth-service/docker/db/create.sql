@@ -1,0 +1,1 @@
+CREATE DATABASE casham_auth_db_test;
